@@ -2,6 +2,9 @@
 
 This repo hosts two plugins in one marketplace: `acceler-presales` (root) and `acceler-post-sales` (`post-sales/`). Each versions independently in its own `.claude-plugin/plugin.json`; entries below are labeled by plugin. Bump the relevant plugin's `version` on every release so teammates' `/plugin marketplace update` picks up the change.
 
+## acceler-presales [0.6.42] — 2026-12-18
+- Automated Knowledge Graph refresh (dynamic sync from Google Drive + instructor sheets).
+
 ## acceler-presales [0.6.41] — 2026-12-17
 - Automated Knowledge Graph refresh (dynamic sync from Google Drive + instructor sheets).
 
